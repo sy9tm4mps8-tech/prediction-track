@@ -1,0 +1,21 @@
+{
+    "schema": 2,
+    "kind": "scan",
+    "market": "eu",
+    "computed_at": "2026-12-01T07:03:13+01:00",
+    "scan_date": "2026-12-01",
+    "close_date": "2026-11-30",
+    "regime": {
+        "env": "neutre",
+        "env_label": "Indécis"
+    },
+    "n": 1,
+    "candidates": [
+        {
+            "ticker": "CBK.DE",
+            "last": 32.09,
+            "target_pct": 16.72,
+            "stop_pct": -7.18
+        }
+    ]
+}
