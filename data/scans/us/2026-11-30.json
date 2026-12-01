@@ -1,0 +1,27 @@
+{
+    "schema": 2,
+    "kind": "scan",
+    "market": "us",
+    "computed_at": "2026-12-01T13:07:24+01:00",
+    "scan_date": "2026-12-01",
+    "close_date": "2026-11-30",
+    "regime": {
+        "env": "neutre",
+        "env_label": "Indécis"
+    },
+    "n": 2,
+    "candidates": [
+        {
+            "ticker": "NTNX",
+            "last": 46.82,
+            "target_pct": 22.38,
+            "stop_pct": -14.68
+        },
+        {
+            "ticker": "INTU",
+            "last": 270.54,
+            "target_pct": 17.95,
+            "stop_pct": -10.09
+        }
+    ]
+}
