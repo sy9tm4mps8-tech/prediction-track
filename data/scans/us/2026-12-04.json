@@ -1,0 +1,51 @@
+{
+    "schema": 2,
+    "kind": "scan",
+    "market": "us",
+    "computed_at": "2026-12-05T09:00:32+01:00",
+    "scan_date": "2026-12-05",
+    "close_date": "2026-12-04",
+    "regime": {
+        "env": "neutre",
+        "env_label": "Indécis"
+    },
+    "n": 6,
+    "candidates": [
+        {
+            "ticker": "MSTR",
+            "last": 64.4,
+            "target_pct": 46.39,
+            "stop_pct": -26.02
+        },
+        {
+            "ticker": "COIN",
+            "last": 91.32,
+            "target_pct": 25.16,
+            "stop_pct": -17.29
+        },
+        {
+            "ticker": "BIDU",
+            "last": 62.47,
+            "target_pct": 12.1,
+            "stop_pct": -9.3
+        },
+        {
+            "ticker": "MSFT",
+            "last": 450.0,
+            "target_pct": 11.23,
+            "stop_pct": -7.27
+        },
+        {
+            "ticker": "CRM",
+            "last": 180.23,
+            "target_pct": 10.33,
+            "stop_pct": -11.09
+        },
+        {
+            "ticker": "NOW",
+            "last": 84.46,
+            "target_pct": 11.37,
+            "stop_pct": -10.87
+        }
+    ]
+}
