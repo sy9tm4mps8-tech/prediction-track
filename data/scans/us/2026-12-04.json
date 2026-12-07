@@ -2,8 +2,8 @@
     "schema": 2,
     "kind": "scan",
     "market": "us",
-    "computed_at": "2026-12-05T09:00:32+01:00",
-    "scan_date": "2026-12-05",
+    "computed_at": "2026-12-07T13:07:08+01:00",
+    "scan_date": "2026-12-07",
     "close_date": "2026-12-04",
     "regime": {
         "env": "neutre",
