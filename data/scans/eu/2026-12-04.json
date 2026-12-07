@@ -2,8 +2,8 @@
     "schema": 2,
     "kind": "scan",
     "market": "eu",
-    "computed_at": "2026-12-05T09:00:27+01:00",
-    "scan_date": "2026-12-05",
+    "computed_at": "2026-12-07T07:03:49+01:00",
+    "scan_date": "2026-12-07",
     "close_date": "2026-12-04",
     "regime": {
         "env": "neutre",
@@ -19,9 +19,9 @@
         },
         {
             "ticker": "GRF.MC",
-            "last": 9.61,
-            "target_pct": 13.82,
-            "stop_pct": -7.41
+            "last": 9.59,
+            "target_pct": 13.96,
+            "stop_pct": -7.42
         }
     ]
 }
