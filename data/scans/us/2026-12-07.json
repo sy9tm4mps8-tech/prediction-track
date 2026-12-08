@@ -1,0 +1,33 @@
+{
+    "schema": 2,
+    "kind": "scan",
+    "market": "us",
+    "computed_at": "2026-12-08T13:06:24+01:00",
+    "scan_date": "2026-12-08",
+    "close_date": "2026-12-07",
+    "regime": {
+        "env": "neutre",
+        "env_label": "Indécis"
+    },
+    "n": 3,
+    "candidates": [
+        {
+            "ticker": "MSTR",
+            "last": 65.07,
+            "target_pct": 39.98,
+            "stop_pct": -24.4
+        },
+        {
+            "ticker": "CRM",
+            "last": 180.21,
+            "target_pct": 9.41,
+            "stop_pct": -11.2
+        },
+        {
+            "ticker": "NOW",
+            "last": 83.49,
+            "target_pct": 11.56,
+            "stop_pct": -11.01
+        }
+    ]
+}
