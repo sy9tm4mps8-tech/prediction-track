@@ -1,0 +1,27 @@
+{
+    "schema": 2,
+    "kind": "scan",
+    "market": "us",
+    "computed_at": "2026-12-09T13:06:25+01:00",
+    "scan_date": "2026-12-09",
+    "close_date": "2026-12-08",
+    "regime": {
+        "env": "neutre",
+        "env_label": "Indécis"
+    },
+    "n": 2,
+    "candidates": [
+        {
+            "ticker": "MSTR",
+            "last": 64.4,
+            "target_pct": 36.68,
+            "stop_pct": -24.15
+        },
+        {
+            "ticker": "ROST",
+            "last": 194.67,
+            "target_pct": 12.37,
+            "stop_pct": -7.8
+        }
+    ]
+}
