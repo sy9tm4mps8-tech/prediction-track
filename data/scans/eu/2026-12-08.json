@@ -1,0 +1,39 @@
+{
+    "schema": 2,
+    "kind": "scan",
+    "market": "eu",
+    "computed_at": "2026-12-09T07:02:51+01:00",
+    "scan_date": "2026-12-09",
+    "close_date": "2026-12-08",
+    "regime": {
+        "env": "neutre",
+        "env_label": "Indécis"
+    },
+    "n": 4,
+    "candidates": [
+        {
+            "ticker": "NESTE.HE",
+            "last": 23.33,
+            "target_pct": 7.91,
+            "stop_pct": -7.01
+        },
+        {
+            "ticker": "CBK.DE",
+            "last": 30.57,
+            "target_pct": 15.34,
+            "stop_pct": -7.66
+        },
+        {
+            "ticker": "MONC.MI",
+            "last": 38.25,
+            "target_pct": 6.75,
+            "stop_pct": -5.57
+        },
+        {
+            "ticker": "A2A.MI",
+            "last": 2.16,
+            "target_pct": 3.45,
+            "stop_pct": -3.08
+        }
+    ]
+}
