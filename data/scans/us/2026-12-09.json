@@ -1,0 +1,27 @@
+{
+    "schema": 2,
+    "kind": "scan",
+    "market": "us",
+    "computed_at": "2026-12-10T13:06:40+01:00",
+    "scan_date": "2026-12-10",
+    "close_date": "2026-12-09",
+    "regime": {
+        "env": "neutre",
+        "env_label": "Indécis"
+    },
+    "n": 2,
+    "candidates": [
+        {
+            "ticker": "ROST",
+            "last": 194.99,
+            "target_pct": 11.07,
+            "stop_pct": -7.23
+        },
+        {
+            "ticker": "CRM",
+            "last": 174.77,
+            "target_pct": 10.81,
+            "stop_pct": -10.47
+        }
+    ]
+}
