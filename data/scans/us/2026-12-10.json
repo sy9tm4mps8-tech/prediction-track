@@ -1,0 +1,57 @@
+{
+    "schema": 2,
+    "kind": "scan",
+    "market": "us",
+    "computed_at": "2026-12-11T13:06:54+01:00",
+    "scan_date": "2026-12-11",
+    "close_date": "2026-12-10",
+    "regime": {
+        "env": "fav",
+        "env_label": "Favorable"
+    },
+    "n": 7,
+    "candidates": [
+        {
+            "ticker": "NOW",
+            "last": 79.95,
+            "target_pct": 13.06,
+            "stop_pct": -10.52
+        },
+        {
+            "ticker": "CRM",
+            "last": 169.42,
+            "target_pct": 12.87,
+            "stop_pct": -10.38
+        },
+        {
+            "ticker": "ROST",
+            "last": 189.96,
+            "target_pct": 12.68,
+            "stop_pct": -7.14
+        },
+        {
+            "ticker": "EBAY",
+            "last": 101.42,
+            "target_pct": 11.35,
+            "stop_pct": -7.76
+        },
+        {
+            "ticker": "COF",
+            "last": 170.0,
+            "target_pct": 7.18,
+            "stop_pct": -5.89
+        },
+        {
+            "ticker": "UBER",
+            "last": 60.55,
+            "target_pct": 8.45,
+            "stop_pct": -7.41
+        },
+        {
+            "ticker": "USB",
+            "last": 53.42,
+            "target_pct": 8.19,
+            "stop_pct": -5.63
+        }
+    ]
+}
