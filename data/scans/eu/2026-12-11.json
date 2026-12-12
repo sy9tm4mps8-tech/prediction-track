@@ -1,0 +1,33 @@
+{
+    "schema": 2,
+    "kind": "scan",
+    "market": "eu",
+    "computed_at": "2026-12-12T09:00:34+01:00",
+    "scan_date": "2026-12-12",
+    "close_date": "2026-12-11",
+    "regime": {
+        "env": "neutre",
+        "env_label": "Indécis"
+    },
+    "n": 3,
+    "candidates": [
+        {
+            "ticker": "NESTE.HE",
+            "last": 21.22,
+            "target_pct": 14.83,
+            "stop_pct": -7.49
+        },
+        {
+            "ticker": "GRF.MC",
+            "last": 9.23,
+            "target_pct": 13.38,
+            "stop_pct": -6.98
+        },
+        {
+            "ticker": "BNR.DE",
+            "last": 53.94,
+            "target_pct": 4.9,
+            "stop_pct": -3.69
+        }
+    ]
+}
