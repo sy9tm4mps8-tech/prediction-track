@@ -2,8 +2,8 @@
     "schema": 2,
     "kind": "scan",
     "market": "eu",
-    "computed_at": "2026-12-12T09:00:34+01:00",
-    "scan_date": "2026-12-12",
+    "computed_at": "2026-12-14T07:06:43+01:00",
+    "scan_date": "2026-12-14",
     "close_date": "2026-12-11",
     "regime": {
         "env": "neutre",
@@ -19,14 +19,14 @@
         },
         {
             "ticker": "GRF.MC",
-            "last": 9.23,
-            "target_pct": 13.38,
-            "stop_pct": -6.98
+            "last": 9.24,
+            "target_pct": 13.21,
+            "stop_pct": -6.97
         },
         {
             "ticker": "BNR.DE",
-            "last": 53.94,
-            "target_pct": 4.9,
+            "last": 53.92,
+            "target_pct": 4.94,
             "stop_pct": -3.69
         }
     ]
