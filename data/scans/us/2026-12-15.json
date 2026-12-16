@@ -1,0 +1,141 @@
+{
+    "schema": 2,
+    "kind": "scan",
+    "market": "us",
+    "computed_at": "2026-12-16T13:06:18+01:00",
+    "scan_date": "2026-12-16",
+    "close_date": "2026-12-15",
+    "regime": {
+        "env": "fav",
+        "env_label": "Favorable"
+    },
+    "n": 21,
+    "candidates": [
+        {
+            "ticker": "MSTR",
+            "last": 56.76,
+            "target_pct": 32.0,
+            "stop_pct": -22.01
+        },
+        {
+            "ticker": "NVDA",
+            "last": 119.18,
+            "target_pct": 18.96,
+            "stop_pct": -12.92
+        },
+        {
+            "ticker": "NOW",
+            "last": 77.27,
+            "target_pct": 12.35,
+            "stop_pct": -9.93
+        },
+        {
+            "ticker": "FISV",
+            "last": 46.82,
+            "target_pct": 18.11,
+            "stop_pct": -10.29
+        },
+        {
+            "ticker": "BMY",
+            "last": 53.51,
+            "target_pct": 13.61,
+            "stop_pct": -7.35
+        },
+        {
+            "ticker": "BA",
+            "last": 150.14,
+            "target_pct": 8.97,
+            "stop_pct": -6.82
+        },
+        {
+            "ticker": "CRM",
+            "last": 161.18,
+            "target_pct": 13.68,
+            "stop_pct": -10.08
+        },
+        {
+            "ticker": "FANG",
+            "last": 162.85,
+            "target_pct": 9.29,
+            "stop_pct": -6.45
+        },
+        {
+            "ticker": "XOM",
+            "last": 146.66,
+            "target_pct": 8.76,
+            "stop_pct": -4.74
+        },
+        {
+            "ticker": "JPM",
+            "last": 290.44,
+            "target_pct": 8.42,
+            "stop_pct": -5.01
+        },
+        {
+            "ticker": "MSFT",
+            "last": 422.3,
+            "target_pct": 11.87,
+            "stop_pct": -7.13
+        },
+        {
+            "ticker": "USB",
+            "last": 50.51,
+            "target_pct": 11.7,
+            "stop_pct": -5.62
+        },
+        {
+            "ticker": "UBER",
+            "last": 57.61,
+            "target_pct": 11.33,
+            "stop_pct": -6.88
+        },
+        {
+            "ticker": "AXP",
+            "last": 289.6,
+            "target_pct": 6.76,
+            "stop_pct": -5.1
+        },
+        {
+            "ticker": "COP",
+            "last": 123.09,
+            "target_pct": 9.61,
+            "stop_pct": -5.52
+        },
+        {
+            "ticker": "C",
+            "last": 104.31,
+            "target_pct": 9.21,
+            "stop_pct": -5.9
+        },
+        {
+            "ticker": "CVX",
+            "last": 191.49,
+            "target_pct": 8.96,
+            "stop_pct": -4.65
+        },
+        {
+            "ticker": "COF",
+            "last": 163.99,
+            "target_pct": 8.71,
+            "stop_pct": -5.94
+        },
+        {
+            "ticker": "WFC",
+            "last": 73.23,
+            "target_pct": 8.69,
+            "stop_pct": -5.5
+        },
+        {
+            "ticker": "EVRG",
+            "last": 80.54,
+            "target_pct": 6.71,
+            "stop_pct": -3.75
+        },
+        {
+            "ticker": "EXC",
+            "last": 42.8,
+            "target_pct": 5.61,
+            "stop_pct": -3.31
+        }
+    ]
+}
