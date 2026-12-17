@@ -1,0 +1,99 @@
+{
+    "schema": 2,
+    "kind": "scan",
+    "market": "eu",
+    "computed_at": "2026-12-17T07:02:52+01:00",
+    "scan_date": "2026-12-17",
+    "close_date": "2026-12-16",
+    "regime": {
+        "env": "neutre",
+        "env_label": "Indécis"
+    },
+    "n": 14,
+    "candidates": [
+        {
+            "ticker": "STLAP.PA",
+            "last": 2.55,
+            "target_pct": 23.9,
+            "stop_pct": -13.68
+        },
+        {
+            "ticker": "BC.MI",
+            "last": 72.62,
+            "target_pct": 16.97,
+            "stop_pct": -6.74
+        },
+        {
+            "ticker": "METSB.HE",
+            "last": 2.54,
+            "target_pct": 8.49,
+            "stop_pct": -5.96
+        },
+        {
+            "ticker": "MONC.MI",
+            "last": 34.84,
+            "target_pct": 11.83,
+            "stop_pct": -5.54
+        },
+        {
+            "ticker": "MC.PA",
+            "last": 357.75,
+            "target_pct": 8.52,
+            "stop_pct": -5.12
+        },
+        {
+            "ticker": "KER.PA",
+            "last": 153.88,
+            "target_pct": 12.12,
+            "stop_pct": -6.39
+        },
+        {
+            "ticker": "WIE.VI",
+            "last": 13.81,
+            "target_pct": 7.28,
+            "stop_pct": -6.26
+        },
+        {
+            "ticker": "CABK.MC",
+            "last": 10.35,
+            "target_pct": 8.59,
+            "stop_pct": -4.97
+        },
+        {
+            "ticker": "KBC.BR",
+            "last": 100.7,
+            "target_pct": 7.81,
+            "stop_pct": -4.3
+        },
+        {
+            "ticker": "RMS.PA",
+            "last": 1169.0,
+            "target_pct": 7.23,
+            "stop_pct": -5.55
+        },
+        {
+            "ticker": "INGA.AS",
+            "last": 25.51,
+            "target_pct": 6.91,
+            "stop_pct": -4.67
+        },
+        {
+            "ticker": "ENI.MI",
+            "last": 22.45,
+            "target_pct": 6.43,
+            "stop_pct": -4.5
+        },
+        {
+            "ticker": "ALO.PA",
+            "last": 8.33,
+            "target_pct": 6.32,
+            "stop_pct": -7.35
+        },
+        {
+            "ticker": "OUT1V.HE",
+            "last": 3.13,
+            "target_pct": 5.93,
+            "stop_pct": -5.35
+        }
+    ]
+}
