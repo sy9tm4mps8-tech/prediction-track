@@ -1,0 +1,99 @@
+{
+    "schema": 2,
+    "kind": "scan",
+    "market": "us",
+    "computed_at": "2026-12-17T13:06:18+01:00",
+    "scan_date": "2026-12-17",
+    "close_date": "2026-12-16",
+    "regime": {
+        "env": "fav",
+        "env_label": "Favorable"
+    },
+    "n": 14,
+    "candidates": [
+        {
+            "ticker": "MSTR",
+            "last": 53.63,
+            "target_pct": 35.7,
+            "stop_pct": -21.82
+        },
+        {
+            "ticker": "MSFT",
+            "last": 422.29,
+            "target_pct": 10.89,
+            "stop_pct": -6.76
+        },
+        {
+            "ticker": "USB",
+            "last": 50.74,
+            "target_pct": 10.36,
+            "stop_pct": -5.37
+        },
+        {
+            "ticker": "PFE",
+            "last": 25.5,
+            "target_pct": 9.89,
+            "stop_pct": -5.34
+        },
+        {
+            "ticker": "UBER",
+            "last": 58.3,
+            "target_pct": 9.11,
+            "stop_pct": -6.61
+        },
+        {
+            "ticker": "COP",
+            "last": 123.54,
+            "target_pct": 8.57,
+            "stop_pct": -5.32
+        },
+        {
+            "ticker": "BA",
+            "last": 150.52,
+            "target_pct": 8.25,
+            "stop_pct": -6.46
+        },
+        {
+            "ticker": "CRM",
+            "last": 156.77,
+            "target_pct": 15.67,
+            "stop_pct": -10.01
+        },
+        {
+            "ticker": "XOM",
+            "last": 146.9,
+            "target_pct": 7.89,
+            "stop_pct": -4.64
+        },
+        {
+            "ticker": "JPM",
+            "last": 292.01,
+            "target_pct": 7.19,
+            "stop_pct": -4.76
+        },
+        {
+            "ticker": "BMY",
+            "last": 53.46,
+            "target_pct": 12.98,
+            "stop_pct": -7.35
+        },
+        {
+            "ticker": "FANG",
+            "last": 162.59,
+            "target_pct": 9.02,
+            "stop_pct": -6.18
+        },
+        {
+            "ticker": "COF",
+            "last": 163.51,
+            "target_pct": 8.32,
+            "stop_pct": -5.54
+        },
+        {
+            "ticker": "AXP",
+            "last": 289.07,
+            "target_pct": 6.5,
+            "stop_pct": -4.77
+        }
+    ]
+}
