@@ -1,0 +1,69 @@
+{
+    "schema": 2,
+    "kind": "scan",
+    "market": "eu",
+    "computed_at": "2026-12-18T07:02:49+01:00",
+    "scan_date": "2026-12-18",
+    "close_date": "2026-12-17",
+    "regime": {
+        "env": "neutre",
+        "env_label": "Indécis"
+    },
+    "n": 9,
+    "candidates": [
+        {
+            "ticker": "BC.MI",
+            "last": 70.0,
+            "target_pct": 19.91,
+            "stop_pct": -7.28
+        },
+        {
+            "ticker": "MONC.MI",
+            "last": 35.25,
+            "target_pct": 9.67,
+            "stop_pct": -5.6
+        },
+        {
+            "ticker": "EVN.VI",
+            "last": 28.35,
+            "target_pct": 7.69,
+            "stop_pct": -4.86
+        },
+        {
+            "ticker": "CABK.MC",
+            "last": 10.4,
+            "target_pct": 7.44,
+            "stop_pct": -4.84
+        },
+        {
+            "ticker": "WIE.VI",
+            "last": 13.8,
+            "target_pct": 6.72,
+            "stop_pct": -5.99
+        },
+        {
+            "ticker": "KER.PA",
+            "last": 152.28,
+            "target_pct": 12.37,
+            "stop_pct": -6.64
+        },
+        {
+            "ticker": "METSB.HE",
+            "last": 2.53,
+            "target_pct": 8.11,
+            "stop_pct": -5.75
+        },
+        {
+            "ticker": "CA.PA",
+            "last": 13.03,
+            "target_pct": 4.77,
+            "stop_pct": -3.35
+        },
+        {
+            "ticker": "RMS.PA",
+            "last": 1161.5,
+            "target_pct": 7.43,
+            "stop_pct": -5.71
+        }
+    ]
+}
