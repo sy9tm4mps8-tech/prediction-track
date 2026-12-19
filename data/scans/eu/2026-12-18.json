@@ -1,0 +1,51 @@
+{
+    "schema": 2,
+    "kind": "scan",
+    "market": "eu",
+    "computed_at": "2026-12-19T09:00:25+01:00",
+    "scan_date": "2026-12-19",
+    "close_date": "2026-12-18",
+    "regime": {
+        "env": "neutre",
+        "env_label": "Indécis"
+    },
+    "n": 6,
+    "candidates": [
+        {
+            "ticker": "STLAP.PA",
+            "last": 2.64,
+            "target_pct": 17.7,
+            "stop_pct": -13.92
+        },
+        {
+            "ticker": "BC.MI",
+            "last": 69.72,
+            "target_pct": 19.2,
+            "stop_pct": -7.17
+        },
+        {
+            "ticker": "MTX.DE",
+            "last": 296.5,
+            "target_pct": 15.09,
+            "stop_pct": -9.32
+        },
+        {
+            "ticker": "METSB.HE",
+            "last": 2.53,
+            "target_pct": 7.58,
+            "stop_pct": -5.48
+        },
+        {
+            "ticker": "EVN.VI",
+            "last": 27.35,
+            "target_pct": 11.07,
+            "stop_pct": -5.64
+        },
+        {
+            "ticker": "KER.PA",
+            "last": 149.88,
+            "target_pct": 13.43,
+            "stop_pct": -6.41
+        }
+    ]
+}
