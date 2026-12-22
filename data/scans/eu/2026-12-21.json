@@ -1,0 +1,21 @@
+{
+    "schema": 2,
+    "kind": "scan",
+    "market": "eu",
+    "computed_at": "2026-12-22T07:02:52+01:00",
+    "scan_date": "2026-12-22",
+    "close_date": "2026-12-21",
+    "regime": {
+        "env": "neutre",
+        "env_label": "Indécis"
+    },
+    "n": 1,
+    "candidates": [
+        {
+            "ticker": "EVN.VI",
+            "last": 27.35,
+            "target_pct": 10.47,
+            "stop_pct": -5.64
+        }
+    ]
+}
