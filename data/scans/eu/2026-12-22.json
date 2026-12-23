@@ -1,0 +1,14 @@
+{
+    "schema": 2,
+    "kind": "scan",
+    "market": "eu",
+    "computed_at": "2026-12-23T07:03:04+01:00",
+    "scan_date": "2026-12-23",
+    "close_date": "2026-12-22",
+    "regime": {
+        "env": "neutre",
+        "env_label": "Indécis"
+    },
+    "n": 0,
+    "candidates": []
+}
