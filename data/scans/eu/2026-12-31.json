@@ -2,7 +2,7 @@
     "schema": 2,
     "kind": "scan",
     "market": "eu",
-    "computed_at": "2027-01-02T09:24:45+01:00",
+    "computed_at": "2027-01-02T10:24:23+01:00",
     "scan_date": "2027-01-02",
     "close_date": "2026-12-31",
     "regime": {
